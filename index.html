@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Urban Coffee — Твой идеальный кофе</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <ul class="menu">
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#menu">Меню</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Urban Coffee</h1>
+        <p>Свежая обжарка и уют в каждой чашке</p>
+        <a href="#menu" class="btn">Посмотреть меню</a>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <div class="about-container">
+        <div class="about-text">
+            <h2>О нашей кофейне</h2>
+            <p>
+                Urban Coffee — это пространство для ценителей. Мы закупаем зерна напрямую у фермеров, 
+                чтобы вы могли насладиться истинным вкусом арабики. Наша атмосфера идеально подходит 
+                как для продуктивной работы, так и для тихих вечеров с книгой.
+            </p>
+        </div>
+        <div class="about-image">
+             <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=600" alt="Интерьер кофейни">
+        </div>
+    </div>
+</section>
+
+<section id="menu" class="section bg-light">
+    <h2>Наше меню</h2>
+
+    <div class="gallery">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&q=80&w=300" alt="Эспрессо">
+            <div class="card-info"><h3>Эспрессо</h3></div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&q=80&w=300" alt="Капучино">
+            <div class="card-info"><h3>Капучино</h3></div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&q=80&w=300" alt="Американо">
+            <div class="card-info"><h3>Американо</h3></div>
+        </div>
+    </div>
+</section>
+
+<section id="contacts" class="section">
+    <h2>Связаться с нами</h2>
+    <form id="contactForm">
+        <input type="text" placeholder="Имя" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <textarea placeholder="Ваше сообщение" rows="5" required></textarea>
+        <button type="submit">Отправить</button>
+    </form>
+    <p id="error" class="error"></p>
+</section>
+
+<footer>
+    <p>© 2025 Urban Coffee</p>
+    <p>
+        📞 <a href="tel:+79006318778">+7 900 631 87 78</a><br>
+        ✉️ <a href="mailto:vsevolodkayranov@gmail.com">vsevolodkayranov@gmail.com</a>
+    </p>
+    <div class="socials">
+        <a href="#">VK</a> | <a href="#">Telegram</a>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
